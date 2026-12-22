@@ -28,9 +28,7 @@ cd ios && bundle install && bundle exec pod install && cd ../..
 The `Podfile` sets `RCT_USE_PREBUILT_RNCORE=0`, so React Native is built from
 source and the optional patch below is compiled in.
 
-In a debug build on a simulator, **Debug > Color Off-screen Rendered** or Xcode's
-view debugger shows the masks. To count render passes, use a Release build on an
-iPhone:
+To count render passes, use a Release build on an iPhone:
 
 ```sh
 UDID=<iPhone udid>   # xcrun devicectl list devices
